@@ -1,7 +1,7 @@
 {
   "name": "dsh-trellis-card",
   "version": "0.1.0",
-  "description": "All-in-one DeepSeek Harness + Trellis integration: injects Trellis workflow context into dsh sessions AND observes dsh activity into Trellis Card.",
+  "description": "Trellis Card bridge for DeepSeek Harness (dsh): pure observer that forwards dsh session/tool activity to Trellis Card.",
   "type": "module",
   "main": "src/index.js",
   "exports": {
