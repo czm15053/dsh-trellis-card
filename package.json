@@ -1,0 +1,38 @@
+{
+  "name": "dsh-trellis-card",
+  "version": "0.1.0",
+  "description": "All-in-one DeepSeek Harness + Trellis integration: injects Trellis workflow context into dsh sessions AND observes dsh activity into Trellis Card.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": {
+      "default": "./src/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src/index.js",
+    "src/lib.js",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "trellis",
+    "trellis-card",
+    "workflow",
+    "ai-agent",
+    "cordis",
+    "plugin"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT"
+}

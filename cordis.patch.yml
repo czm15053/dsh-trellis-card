@@ -1,0 +1,4 @@
+# dsh-trellis-card bundle patch: injects Trellis workflow context and observes dsh activity.
+- insert:
+    - id: dsh-trellis-card
+      name: 'dsh-trellis-card'
